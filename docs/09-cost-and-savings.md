@@ -8,7 +8,7 @@ What the annual maintenance contract (AMC) costs, and what it is worth in units 
 - Tariff: about 15 to 17 rupees a unit all-in, my estimate for an industrial connection in Western India, including
   time-of-day and demand charges.
 - Annual generation now: 13 to 16 lakh kWh.
-- Performance: about 66% in 2020, about 85 to 89% now.
+- Performance: about 66% in 2020 and when I joined in December 2021, about 85 to 89% now.
 
 ## Break-even, the safe number
 

@@ -26,7 +26,7 @@ a previous employer. I'm not naming the company or the site.
 | 2018 | about 87% | Commissioning (before I joined) |
 | 2019 | about 62% | Attributed to the COVID period (before I joined) |
 | 2020 | about 66% | Still down (before I joined) |
-| December 2021 | not recorded here | I joined and started studying the plant |
+| December 2021 | about 66% | I joined and started studying the plant |
 | About a year after string triage | about 75% | Removing faulty strings protected the inverters |
 | After planned PM, cooling and a corrected baseline | 85 to 89% | See below |
 
