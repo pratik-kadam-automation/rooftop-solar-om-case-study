@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" font-family="Arial, Helvetica, sans-serif">
-<rect width="1000" height="540" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="Arial, Helvetica, sans-serif">
+<rect width="1000" height="560" fill="#ffffff"/>
 <text x="500" y="44" text-anchor="middle" font-size="24" font-weight="bold" fill="#111827">Reported plant performance against expected output</text>
 <text x="500" y="70" text-anchor="middle" font-size="15" fill="#6b7280">About 930 kW rooftop plant, percent of expected output (plane-of-array basis)</text>
 <line x1="50" y1="430" x2="960" y2="430" stroke="#e5e7eb" stroke-width="1"/>
@@ -23,7 +23,7 @@
 <rect x="340" y="232" width="110" height="198" rx="4" fill="#dc2626"/>
 <text x="395" y="262" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">66%</text>
 <text x="395" y="456" text-anchor="middle" font-size="13" fill="#374151">2020</text>
-<text x="395" y="474" text-anchor="middle" font-size="13" fill="#374151">study starts</text>
+<text x="395" y="474" text-anchor="middle" font-size="13" fill="#374151">before I joined</text>
 <rect x="480" y="205" width="110" height="225" rx="4" fill="#d97706"/>
 <text x="535" y="235" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffffff">75%</text>
 <text x="535" y="456" text-anchor="middle" font-size="13" fill="#374151">About a year after</text>
@@ -40,4 +40,5 @@
 <text x="752" y="208" font-size="13" fill="#15803d">azimuth loss: about 85%</text>
 <text x="500" y="508" text-anchor="middle" font-size="12" fill="#6b7280">The expected-output model was corrected during the study. Read this as a reported trend, not a like-for-like comparison.</text>
 <text x="500" y="525" text-anchor="middle" font-size="12" fill="#6b7280">Figures are from my own notes and dashboards and have not been audited.</text>
+<text x="500" y="542" text-anchor="middle" font-size="12" fill="#6b7280">I joined the plant's owner in December 2021, when it was at about 66%.</text>
 </svg>
