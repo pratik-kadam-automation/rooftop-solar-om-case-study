@@ -3,7 +3,7 @@
 ## Context
 
 An industrial rooftop solar plant of about 930 kW, commissioned in 2018, at a site in the monsoon belt of
-Western India. I started studying it in 2020. I wanted to understand how a plant like this really behaves,
+Western India. I joined that employer in December 2021 and started studying the plant then. I wanted to understand how a plant like this really behaves,
 beyond the commissioning papers, so I walked it, read the data every day and kept notes. The plant belonged to
 a previous employer. I'm not naming the company or the site.
 
@@ -23,9 +23,10 @@ a previous employer. I'm not naming the company or the site.
 
 | When | Reported performance against expected output | What was going on |
 |---|---|---|
-| 2018 | about 87% | Commissioning |
-| 2019 | about 62% | Attributed to the COVID period |
-| 2020 | about 66% | Still down. I started studying the plant |
+| 2018 | about 87% | Commissioning (before I joined) |
+| 2019 | about 62% | Attributed to the COVID period (before I joined) |
+| 2020 | about 66% | Still down (before I joined) |
+| December 2021 | not recorded here | I joined and started studying the plant |
 | About a year after string triage | about 75% | Removing faulty strings protected the inverters |
 | After planned PM, cooling and a corrected baseline | 85 to 89% | See below |
 

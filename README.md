@@ -1,11 +1,12 @@
 # Rooftop solar O&M case study
 
-How I took a neglected rooftop solar plant from about 66% of expected output back to 85 to 89%, what I found on the way,
+How I took a neglected rooftop solar plant from about 66% of expected output (the 2020 figure) back to 85 to 89%, what I found on the way,
 and the small tools I wrote to make the checks repeatable.
 
 The plant is about 930 kW, commissioned in 2018, in the monsoon belt of Western India. It belonged to a previous
-employer. I'm not naming the company or the site. All figures come from my own notes and dashboards and have not been
-independently audited.
+employer, where I joined in December 2021 and started working on it. The 2018 to 2020 rows below are the plant's history
+before I joined. I'm not naming the company or the site. All figures come from my own notes and dashboards and have not
+been independently audited.
 
 ![Eight places a rooftop plant loses power](assets/roof-faults.svg)
 
@@ -13,9 +14,10 @@ independently audited.
 
 | Stage | Reported performance against expected output |
 |---|---|
-| 2018, commissioning | about 87% |
-| 2019 | about 62% |
-| 2020, when I started studying it | about 66% |
+| 2018, commissioning (before I joined) | about 87% |
+| 2019 (before I joined) | about 62% |
+| 2020 (before I joined) | about 66% |
+| December 2021, I joined and started studying it | not recorded here |
 | About a year after string triage | about 75% |
 | After planned PM, cooling and a corrected baseline | 85 to 89% |
 
